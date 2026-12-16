@@ -10,3 +10,6 @@ Pwc
 Oracle
 Accenture
 Albertsons
+Capgemini
+Wipro
+Infosys
