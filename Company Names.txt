@@ -5,7 +5,7 @@ Microsoft
 Meta
 Honeywell
 Deloitte 
-Jp Morgan 
+Jp Morgan (priyanka is here)
 Pwc
 Oracle
 Accenture
@@ -13,3 +13,31 @@ Albertsons
 Capgemini
 Wipro
 Infosys
+
+Netsmart India (sai ganesh is here)
+
+Atlassian
+Adobe
+Cisco
+Intuit
+Nutanix
+
+Razorpay
+PhonePe
+CRED
+Groww
+Pine Labs / Slice
+Flipkart
+Swiggy
+Zomato
+Zepto
+Blinkit
+Meesho
+
+BrowserStack (sriman previously worked here)
+Skydance (sriman is here)
+Goldman Sachs
+Morgan Stanley
+Wells Fargo
+
+brillio - one senior is working here.
